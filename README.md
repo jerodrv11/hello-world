@@ -1,2 +1,2 @@
 # hello-world
-This is a practice repository
+Lets practice some coding
